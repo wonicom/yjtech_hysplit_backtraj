@@ -1,0 +1,12 @@
+{YY} {MM} {DD} {HH}
+{RUNH}
+0
+10000.0
+1
+/data/met
+ARLDATA.BIN
+1
+35.8000 129.1500   41   41   0.0090  0.0111
+0.0
+{OUT_DIR}
+CDUMP
