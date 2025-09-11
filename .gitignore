@@ -1,0 +1,6 @@
+/data/
+cache/
+output/
+*.BIN
+*.json
+*.nc
